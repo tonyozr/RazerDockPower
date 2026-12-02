@@ -14,6 +14,7 @@
 		AA0000000000000000000024 /* RazerDockPowerDriver.iig in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000015 /* RazerDockPowerDriver.iig */; };
 		AA0000000000000000000025 /* RazerDockPowerDriver.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* RazerDockPowerDriver.cpp */; };
 		AA0000000000000000000026 /* DriverKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001C /* DriverKit.framework */; };
+		AA0000000000000000000028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001E /* Assets.xcassets */; };
 		AA0000000000000000000027 /* Driver.dext in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001B /* Driver.dext */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -46,6 +47,7 @@
 		AA0000000000000000000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000012 /* ExtensionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionManager.swift; sourceTree = "<group>"; };
 		AA0000000000000000000013 /* DockStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockStatus.swift; sourceTree = "<group>"; };
+		AA000000000000000000001E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA0000000000000000000014 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
 		AA0000000000000000000015 /* RazerDockPowerDriver.iig */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.iig; path = RazerDockPowerDriver.iig; sourceTree = "<group>"; };
 		AA0000000000000000000016 /* RazerDockPowerDriver.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RazerDockPowerDriver.cpp; sourceTree = "<group>"; };
@@ -95,6 +97,7 @@
 				AA0000000000000000000011 /* ContentView.swift */,
 				AA0000000000000000000012 /* ExtensionManager.swift */,
 				AA0000000000000000000013 /* DockStatus.swift */,
+				AA000000000000000000001E /* Assets.xcassets */,
 				AA0000000000000000000014 /* App.entitlements */,
 			);
 			path = App;
@@ -208,6 +211,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA0000000000000000000028 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -293,6 +297,7 @@
 		AA0000000000000000000052 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -317,6 +322,7 @@
 		AA0000000000000000000053 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;

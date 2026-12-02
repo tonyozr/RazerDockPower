@@ -24,6 +24,7 @@ Matching is by VID:PID only, so any hub firmware revision matches.
 - `Driver/`: the dext. `Info.plist` with the personalities, `Driver.entitlements`, and a placeholder class (a dext must contain an executable).
 - `Config/Signing.xcconfig`: placeholders only. Real Team ID and prefix are injected at build time.
 - `Makefile` + `scripts/build.swift`: build, install, share, release, status (run `make` for the list).
+- `scripts/make_icon.swift`: draws the app icon into `App/Assets.xcassets` (`swift scripts/make_icon.swift`).
 - `scripts/INSTALL.md`: instructions packed into the shared zip. `scripts/ExportOptions.plist`: Developer ID export.
 
 ## Make targets

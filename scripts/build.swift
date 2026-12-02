@@ -230,6 +230,10 @@ func install() throws {
     step("Installing to /Applications")
     _ = try run(["pkill", "-x", "RazerDockPower"], allowFailure: true)
     try run(["ditto", debugApp.path, installedApp.path])
+    // ditto updates the files but not the bundle's own date, so Finder/Dock keep a cached icon.
+    try run(["touch", installedApp.path])
+    try run(["/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+             "-f", installedApp.path])
     try run(["open", installedApp.path])
     print("""
     Opened \(installedApp.path).
