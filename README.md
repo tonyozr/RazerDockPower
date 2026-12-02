@@ -11,6 +11,8 @@ No driver code runs. The personalities in `Driver/Info.plist` make the kernel's 
 into the dock's VIA Labs hubs.
 No kext, no Reduced Security, no SIP changes.
 
+![RazerDockPower app window: both dock hubs at 1100 mA, no devices refused power](docs/screenshot.png)
+
 | Dock hub | VID:PID |
 |---|---|
 | VIA Labs USB2.0 Hub | 2109:2822 |
