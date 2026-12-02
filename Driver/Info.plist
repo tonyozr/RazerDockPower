@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>OSBundleUsageDescription</key>
+	<string>Tells macOS that the USB ports of the Razer USB4 Dock can supply 1100 mA, so bus-powered devices that need more than 500 mA work.</string>
+	<key>OSMinimumDriverKitVersion</key>
+	<string>21.0</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<!--
+		  No driver code runs. Each personality makes Apple's in-kernel
+		  AppleUSBHostMergeProperties match the dock's VIA Labs USB2 hub and copy
+		  IOProviderMergeProperties onto it.
+		  Matching is by VID:PID only (no bcdDevice), so docks with other hub
+		  firmware revisions match too. Both USB2 hubs of the dock are covered.
+		-->
+		<key>RazerUSB4Dock_USB2Hub_2822</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>IOClass</key>
+			<string>AppleUSBHostMergeProperties</string>
+			<key>IOProviderClass</key>
+			<string>IOUSBHostDevice</string>
+			<key>idVendor</key>
+			<integer>8457</integer>
+			<key>idProduct</key>
+			<integer>10274</integer>
+			<key>IOProviderMergeProperties</key>
+			<dict>
+				<key>kUSBHubPowerSupply</key>
+				<integer>4400</integer>
+				<key>kUSBSleepPortCurrentLimit</key>
+				<integer>1100</integer>
+				<key>kUSBWakePortCurrentLimit</key>
+				<integer>1100</integer>
+			</dict>
+		</dict>
+		<key>RazerUSB4Dock_USB2Hub_2817</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>IOClass</key>
+			<string>AppleUSBHostMergeProperties</string>
+			<key>IOProviderClass</key>
+			<string>IOUSBHostDevice</string>
+			<key>idVendor</key>
+			<integer>8457</integer>
+			<key>idProduct</key>
+			<integer>10263</integer>
+			<key>IOProviderMergeProperties</key>
+			<dict>
+				<key>kUSBHubPowerSupply</key>
+				<integer>4400</integer>
+				<key>kUSBSleepPortCurrentLimit</key>
+				<integer>1100</integer>
+				<key>kUSBWakePortCurrentLimit</key>
+				<integer>1100</integer>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

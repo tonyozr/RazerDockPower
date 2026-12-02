@@ -1,0 +1,16 @@
+#ifndef RazerDockPowerDriver_h
+#define RazerDockPowerDriver_h
+
+#include <Availability.h>
+#include <DriverKit/IOService.iig>
+
+// Placeholder class. A dext must contain an executable, but no personality
+// in Info.plist uses this class: all work is done by the kernel's
+// AppleUSBHostMergeProperties, so this code never runs.
+class RazerDockPowerDriver: public IOService
+{
+public:
+    virtual kern_return_t Start(IOService * provider) override;
+};
+
+#endif /* RazerDockPowerDriver_h */

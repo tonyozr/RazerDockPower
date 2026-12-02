@@ -1,0 +1,11 @@
+// Placeholders. Leave them as they are: `make build` (scripts/build.swift) detects the paid team
+// signed in to Xcode and writes build/Signing.generated.xcconfig for the duration of the build only,
+// so personal data never lands in project files. Override with: make build TEAM_ID=... BUNDLE_PREFIX=...
+// Building from the Xcode app: put your values in build/Signing.generated.xcconfig yourself.
+//   App ID:    $(BUNDLE_PREFIX).RazerDockPower
+//   Driver ID: $(BUNDLE_PREFIX).RazerDockPower.Driver
+
+DEVELOPMENT_TEAM =
+BUNDLE_PREFIX = com.example
+
+#include? "../build/Signing.generated.xcconfig"
